@@ -1,0 +1,231 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+body {
+    font: 16px/1.6 system-ui, sans-serif;
+    color: #12302d;
+    background: #e8f5f2;
+}
+main {
+    background: white;
+}
+a {
+    color: inherit;
+    text-decoration: none;
+}
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 14px 20px;
+    background: white;
+    border-bottom: 1px solid #e8f5f2;
+}
+nav div {
+    display: flex;
+    flex-wrap: wrap;
+}
+nav a {
+    margin-right: 14px;
+    font-weight: 600;
+    color: #0f766e;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 40px 18px 64px;
+    background: #0f766e;
+    color: white;
+    clip-path: polygon(0 0, 100% 0, 100% 82%, 0 100%);
+}
+h1 {
+    font-size: 1.7rem;
+    line-height: 1.1;
+    margin-bottom: 8px;
+    white-space: nowrap;
+}
+header p {
+    font-weight: 600;
+}
+.photo {
+    width: 110px;
+    height: 136px;
+    flex: none;
+    object-fit: cover;
+    object-position: top;
+    background: white;
+    border: 4px solid white;
+    border-radius: 60px 60px 16px 16px;
+}
+section {
+    padding: 28px 24px;
+}
+h2 {
+    font-size: 1.3rem;
+    text-align: center;
+    margin-bottom: 20px;
+}
+h2::after {
+    content: "";
+    display: block;
+    width: 36px;
+    height: 4px;
+    margin: 6px auto 0;
+    background: #14a38f;
+    border-radius: 4px;
+}
+.about {
+    text-align: center;
+    color: #4b6662;
+}
+.skills {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+.skills li {
+    padding: 10px;
+    text-align: center;
+    font-weight: 600;
+    background: #e8f5f2;
+    border-radius: 10px;
+}
+.skills li:last-child {
+    grid-column: span 2;
+}
+.item {
+    padding: 16px;
+    margin-bottom: 12px;
+    background: #e8f5f2;
+    border-left: 5px solid #14a38f;
+    border-radius: 12px;
+}
+.item p {
+    color: #4b6662;
+}
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+}
+.tags span {
+    padding: 2px 12px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #0f766e;
+    background: white;
+    border-radius: 99px;
+}
+.contact a,
+.contact div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #e8f5f2;
+    overflow-wrap: anywhere;
+}
+svg {
+    width: 22px;
+    height: 22px;
+    flex: none;
+    fill: none;
+    stroke: #14a38f;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+.links {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+.contact .links a {
+    flex: 1;
+    justify-content: center;
+    padding: 8px 4px;
+    font-weight: 600;
+    border: 2px solid #0f766e;
+    border-radius: 99px;
+}
+.contact .links a:hover {
+    color: white;
+    background: #0f766e;
+}
+footer {
+    padding: 20px;
+    text-align: center;
+    color: #4b6662;
+    background: #e8f5f2;
+}
+@media (min-width: 800px) {
+    header {
+        min-height: 460px;
+        padding-top: 60px;
+        padding-bottom: 110px;
+    }
+    h1 {
+        font-size: 4rem;
+    }
+    header p {
+        font-size: 1.4rem;
+    }
+    .photo {
+        width: 280px;
+        height: 340px;
+    }
+    section {
+        max-width: 1048px;
+        margin: auto;
+        padding-top: 56px;
+        padding-bottom: 56px;
+    }
+    h2 {
+        font-size: 2rem;
+    }
+    .about {
+        max-width: 700px;
+        margin: auto;
+        font-size: 1.2rem;
+    }
+    .skills {
+        grid-template-columns: repeat(5, 1fr);
+    }
+    .skills li:last-child {
+        grid-column: span 1;
+    }
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+    .contact a,
+    .contact div,
+    .links {
+        max-width: 520px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+@media (min-width: 1048px) {
+    nav,
+    header {
+        padding-left: calc(50% - 500px);
+        padding-right: calc(50% - 500px);
+    }
+}
